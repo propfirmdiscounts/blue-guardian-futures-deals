@@ -1,6 +1,6 @@
 # Blue Guardian Futures Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Blue Guardian Futures discount code is PFD — 35% OFF, which can be applied on the checkout page anytime. The newest is "40% Off All Futures Challenge Pricing (code PFD)".
+As of December 2026, the verified Blue Guardian Futures discount code is PFD — 35% OFF, which can be applied on the checkout page anytime. The newest is "40% Off All Futures Challenge Pricing (code PFD)".
 
 > At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best. Built by traders, for traders, our goal is simple: to bridge the gap between skill and opportunity.
 > Many skilled traders never reach their potential because they lack access to meaningful capital. Blue Guardian removes that barrier — giving disciplined traders the chance to prove their edge, earn funding, and scale their performance without risking their own capital.
@@ -11,7 +11,7 @@ As of November 2026, the verified Blue Guardian Futures discount code is PFD —
 - Discount: 35% off (what the code takes off the firm's newest deal; it applies to every Blue Guardian Futures deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-06-22
-- Trustpilot: [3.6/5 (1573 reviews)](https://www.trustpilot.com/review/blueguardianfutures.com)
+- Trustpilot: [3.6/5 (1558 reviews)](https://www.trustpilot.com/review/blueguardianfutures.com)
 - GitHub repository: [Blue Guardian Futures Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/blue-guardian-futures-deals)
 - Activate: [Activate Blue Guardian Futures Discount Code](https://propfirmdiscount.com/go/blueguardianfutures)
 - Firm page: [Blue Guardian Futures Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/)
