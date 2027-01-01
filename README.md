@@ -1,6 +1,6 @@
 # Blue Guardian Futures Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Blue Guardian Futures discount code is PFD — 40% OFF, which can be applied on the checkout page anytime. The newest is "40% Off All Futures Challenge Pricing (code PFD)".
+As of January 2027, the verified Blue Guardian Futures discount code is PFD — 40% OFF, which can be applied on the checkout page anytime. The newest is "40% Off All Futures Challenge Pricing (code PFD)".
 
 > At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best. Built by traders, for traders, our goal is simple: to bridge the gap between skill and opportunity.
 > Many skilled traders never reach their potential because they lack access to meaningful capital. Blue Guardian removes that barrier — giving disciplined traders the chance to prove their edge, earn funding, and scale their performance without risking their own capital.
